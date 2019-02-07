@@ -1,0 +1,23 @@
+# 2019-02-07
+
+## Vad har jag gjort idag?
+* En enkel skiss på layout.
+* Kopierat mitt inloggningssystem.
+* Skapat en ny databas.
+* Anpassat inloggningssystemet att funka med nya databasen.
+
+## Vilka problem hade jag
+* Missade att ändra koden i inloggningssystemet på vissa ställen för att anpassa till den nya databasen.
+
+## Vad ska jag göra nästa gång?
+* Börja skissa på layout samt sekvensdiagram.
+* Börja skriva kod för att göra inlägg.
+
+------------------------------------
+# YYYY-MM-DD
+
+## Vad har jag gjort idag?
+
+## Vilka problem hade jag
+
+## Vad ska jag göra nästa gång?
