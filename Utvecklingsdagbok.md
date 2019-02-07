@@ -2,7 +2,7 @@
 
 ## Vad har jag gjort idag?
 * Börjat med css.
-* Gjort header samt placeholder inlägg.
+* Gjort header samt placeholder-inlägg.
 * Börjat på ett er-diagram.
 
 ## Vilka problem hade jag?
