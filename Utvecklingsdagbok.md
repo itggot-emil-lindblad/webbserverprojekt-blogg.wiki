@@ -1,3 +1,16 @@
+# 2019-02-09
+
+## Vad har jag gjort idag?
+* Fixat lite med login fält i header.
+* Påbörjat profilsidan och inlägg i databas.
+
+## Vilka problem hade jag?
+* Hur layouten ska se ut när man kollar på sina egna inlägg.
+
+## Vad ska jag göra nästa gång?
+* Fortsätta jobba med profilsidan.
+* Strukturera om min databas.
+
 # 2019-02-07 #2
 
 ## Vad har jag gjort idag?
