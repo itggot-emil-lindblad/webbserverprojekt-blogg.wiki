@@ -1,3 +1,16 @@
+# 2019-02-21
+
+## Vad har jag gjort idag?
+* Jobbat med profil sidan, man kan nu skapa och redigera inlägg.
+
+## Vilka problem hade jag?
+* Problem med dynamiska paths
+* Allmän syntax
+
+## Vad ska jag göra nästa gång?
+* Göra så att man kan ta bort inlägg
+* Fix login systemet så att inlägg är bundna till användare.
+
 # 2019-02-09
 
 ## Vad har jag gjort idag?
