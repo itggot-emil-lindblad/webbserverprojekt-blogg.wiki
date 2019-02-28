@@ -1,3 +1,15 @@
+# 2019-02-28
+
+## Vad har jag gjort idag?
+* Fixat så att inlägg är kopplade till olika användare.
+
+## Vilka problem hade jag?
+* Problem med sessions och sql för att hämta rätt inlägg.
+
+## Vad ska jag göra nästa gång?
+* Kunna hantera bilder med samma namn.
+* Börja med att kunna visa andra användares profilsidor.
+
 # 2019-02-23
 
 ## Vad har jag gjort idag?
