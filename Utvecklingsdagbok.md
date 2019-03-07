@@ -1,3 +1,15 @@
+# 2019-03-07
+
+## Vad har jag gjort idag?
+* Fixat så att alla bilder får ett nytt namn genererat.
+* På börjat med att kunna göra olika profil sidor med dynamiska routes.
+
+## Vilka problem hade jag?
+* Jobbigt att börja med dynamiska routes nu, skulle gjort detta tidigare.
+
+## Vad ska jag göra nästa gång?
+* Fortsätta med dynamiska routes.
+
 # 2019-02-28
 
 ## Vad har jag gjort idag?
