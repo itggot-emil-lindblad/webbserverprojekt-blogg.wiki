@@ -1,3 +1,17 @@
+# 2019-03-09 - 2019-03-11
+
+## Vad har jag gjort idag?
+* Rensat databasen.
+* Fixat dynamiska routes.
+
+## Vilka problem hade jag?
+* Förstod inte hur man skulle ta med id i redirects.
+
+## Vad ska jag göra nästa gång?
+* Lägga till olika diagram.
+* Kolla om det är något mer som behöver göras.
+* Se över all kod och databasen efter skräp.
+
 # 2019-03-07
 
 ## Vad har jag gjort idag?
