@@ -8,6 +8,7 @@
 * Förstod inte hur man skulle ta med id i redirects.
 
 ## Vad ska jag göra nästa gång?
+* Fixa secured routes.
 * Lägga till olika diagram.
 * Kolla om det är något mer som behöver göras.
 * Se över all kod och databasen efter skräp.
