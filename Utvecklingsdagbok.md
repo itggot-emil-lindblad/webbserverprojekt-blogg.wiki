@@ -1,3 +1,17 @@
+# 2019-03-14
+
+## Vad har jag gjort idag?
+* Uppdaterat mitt ER-diagram
+* Fixat secured routes
+## Vilka problem hade jag?
+* Logiken bakom secured routes, hur jag skulle jämföra de förfrågningar som kom in
+och de routes som ska kollas.
+* Rensat databas
+## Vad ska jag göra nästa gång?
+* Sekvensdiagram
+* Se över redigering av profilen.
+* Bli klar
+
 # 2019-03-09 - 2019-03-11
 
 ## Vad har jag gjort idag?
